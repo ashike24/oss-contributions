@@ -11,3 +11,4 @@ The contributions are made with AI assistance (Claude Code), which is disclosed 
 | 4 | sktime/skpro | [#1514](https://github.com/sktime/skpro/pull/1514) | [#1513](https://github.com/sktime/skpro/issues/1513) | `MOMFitter` did not match the variance | Open |
 | 5 | pykalman/pykalman | [#229](https://github.com/pykalman/pykalman/pull/229) | [#228](https://github.com/pykalman/pykalman/issues/228) | `KalmanFilter.sample` ignored covariances that change over time | Open |
 | 6 | sktime/sktime | [#12593](https://github.com/sktime/sktime/pull/12593) | [#12592](https://github.com/sktime/sktime/issues/12592) | `ThetaForecaster` forecasts were shifted by one step of the drift | Open |
+| 7 | sktime/skpro | [#1524](https://github.com/sktime/skpro/pull/1524) | [#1523](https://github.com/sktime/skpro/issues/1523) | `bw_isj_1d` bandwidth was too small and depended on the units of the data | Open |
