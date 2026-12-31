@@ -24,3 +24,13 @@ variance, the previous result is kept.
 
 Mean and variance match the sample for 6 cases, 5 of which fail without the fix. Further tests cover the cases
 where the previous result is kept.
+
+## Review feedback
+
+- Constant data with a fixed scale caused a division by zero. Fixed earlier, with a test.
+- If the mean is more than about 10^10 times the standard deviation, rounding of the mean could exceed the
+  tolerance, and the variance was not matched. The tolerance now includes the rounding error.
+- A distribution instance with `index` and `columns` raised an error, which it did not before the fix. The
+  sample moments are now used directly again in this case.
+- Distributions that only define `ppf` now show a warning that their moments are approximated. The warning is
+  correct, so it was kept.
