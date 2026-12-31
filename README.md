@@ -13,5 +13,6 @@ The contributions are made with AI assistance (Claude Code), which is disclosed 
 | 6 | sktime/sktime | [#12593](https://github.com/sktime/sktime/pull/12593) | [#12592](https://github.com/sktime/sktime/issues/12592) | `ThetaForecaster` forecasts were shifted by one step of the drift | Open, waiting for review and CI approval |
 | 7 | sktime/skpro | [#1524](https://github.com/sktime/skpro/pull/1524) | [#1523](https://github.com/sktime/skpro/issues/1523) | `bw_isj_1d` bandwidth was too small and depended on the units of the data | Open, waiting for review and CI approval |
 | 8 | shap/shap | [#5508](https://github.com/shap/shap/pull/5508) | [#5507](https://github.com/shap/shap/issues/5507) | PyTorch `GradientExplainer` ignored the background when explaining a layer | Open, waiting for review and CI approval |
+| 9 | sktime/pytorch-forecasting | [#2680](https://github.com/sktime/pytorch-forecasting/pull/2680) | [#2679](https://github.com/sktime/pytorch-forecasting/issues/2679) | `Samformer` forecasts were not transformed back to the scale of the data | Open, waiting for review |
 
 Status as of 2026-12-30. Each pull request is explained in [docs](docs).
