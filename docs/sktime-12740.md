@@ -19,3 +19,15 @@ stopped storing the data in the base class (version 1.2.0).
 ## Fix
 
 The class now has its own `_update`, which appends the new data to the history.
+
+## Test
+
+The test series alternates between 1 and -1, so the model learns "the next value is minus the last one". Then the
+value 5 is added with `update`. The forecast must be -5 and 5. Before the fix, it was 1 and -1. This is checked for
+one series and for two series in one model. A second test does the same with an additional input variable. All of
+them fail without the fix.
+
+## Effect
+
+In a backtest on the airline data without retraining, the mean absolute error was 116.1 before the fix and is 20.8
+with it. With retraining in every step, it is 18.9.
