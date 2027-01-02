@@ -34,3 +34,8 @@ This is a toy example that shows the effect, not a benchmark.
 Shift and scale the past values, and check that the forecast is shifted and scaled in the same way. Checked with
 and without covariates, for a point forecast and for quantiles. All four cases fail without the fix. The existing
 tests only checked the shape of the forecast and that training runs.
+
+## Review feedback
+
+- A reviewer found the test too long for a small change. It is now one short case with the same check, and it still
+  fails without the fix.
