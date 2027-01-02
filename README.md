@@ -15,5 +15,6 @@ The contributions are made with AI assistance (Claude Code), which is disclosed 
 | 8 | shap/shap | [#5508](https://github.com/shap/shap/pull/5508) | [#5507](https://github.com/shap/shap/issues/5507) | PyTorch `GradientExplainer` ignored the background when explaining a layer | Open, review feedback addressed; waiting for review and CI approval |
 | 9 | sktime/pytorch-forecasting | [#2680](https://github.com/sktime/pytorch-forecasting/pull/2680) | [#2679](https://github.com/sktime/pytorch-forecasting/issues/2679) | `Samformer` forecasts were not transformed back to the scale of the data | Open, a reviewer asked about the size of the test; CI failing on macOS only |
 | 10 | shap/shap | [#5533](https://github.com/shap/shap/pull/5533) | [#5532](https://github.com/shap/shap/issues/5532) | `output_rank_order="max_abs"` explained the smallest outputs instead of the largest (TensorFlow) | Open, waiting for review and CI approval |
+| 11 | sktime/sktime | [#12740](https://github.com/sktime/sktime/pull/12740) | [#12739](https://github.com/sktime/sktime/issues/12739) | `MCRecursiveProbaReductionForecaster` ignored new data after `update` | Open, waiting for review and CI approval |
 
 Status as of 2027-01-01. Each pull request is explained in [docs](docs).
